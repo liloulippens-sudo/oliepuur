@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <title>OliePuur</title>
+</head>
+<body>
+
+<header>
+  <nav>
+    <span class="logo">OliePuur</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <section id="home">
+  <h2>Welkom!</h2>
+  <p>Ontdek interactieve tools voor jouw gezondheid 🌱</p>
+
+  <div class="card">
+    <h3>Motivatie Generator</h3>
+    <p id="quote">Klik voor motivatie!</p>
+    <button onclick="newQuote()">Nieuwe quote</button>
+  </div>
+</section>
+
+<section id="tools">
+  <h2>Gezondheid Tools</h2>
+
+  <div class="card">
+    <h3>Drink Water Reminder 💧</h3>
+    <p id="waterStatus">Nog niet gestart</p>
+    <button onclick="startWaterReminder()">Start Reminder</button>
+  </div>
+
+  <div class="card">
+    <h3>Ademhalingsoefening 🧘</h3>
+    <p id="breath">Klik start</p>
+    <button onclick="startBreathing()">Start</button>
+  </div>
+
+  <div class="card">
+    <h3>Stappenteller (simulatie)</h3>
+    <p id="steps">0 stappen</p>
+    <button onclick="addStep()">Stap +</button>
+  </div>
+</section>
+
+<!-- PRODUCTEN -->
+<section class="products">
+    <h2>Producten</h2>
+    <div class="product-grid">
+
+      <div class="card">
+        <img src="afbeeldingen/lavendel.jpg" alt="Lavendel" />
+        <div class="card-info">
+          <h3>Lavendel Olie</h3>
+          <p>Een rustgevende en kalmerende olie, perfect voor ontspanning na een lange dag. Helpt bij stress,
+            slaapproblemen en spierpijn.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="afbeeldingen/pepermunt.jpg" alt="pepermunt" />
+        <div class="card-info">
+          <h3>pepermunt Olie</h3>
+          <p>Een verfrissende en energiegevende olie met een krachtige, heldere geur. Verlicht hoofdpijn, verbetert de
+            concentratie en ondersteunt de spijsvertering.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="afbeeldingen/frankensens.jpg" alt="Frankincense" />
+        <div class="card-info">
+          <h3>Frankincense Olie</h3>
+          <p>Een diepe, harsachtige olie met eeuwenoude helende eigenschappen. Ondersteunt de ademhaling, bevordert
+            meditatie en heeft ontstekingsremmende werking.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="afbeeldingen/tea tree.jpg" alt="Tea Tree" />
+        <div class="card-info">
+          <h3>Tea Tree Olie</h3>
+          <p>Een krachtige reinigings- en ontsmettingsolie. Ideaal voor de huid, helpt bij acne, schimmelinfecties en
+            kleine wondjes.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="afbeeldingen/eucalyptys.jpg" alt="Eucalyptus" />
+        <div class="card-info">
+          <h3>Eucalyptus Olie</h3>
+          <p>Een frisse, luchtzuiverende olie die de luchtwegen vrijmaakt. Perfect bij verkoudheid, sinusklachten en
+            voor een heldere geest.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="afbeeldingen/ylang ylang.jpg" alt="Ylang Ylang" />
+        <div class="card-info">
+          <h3>Ylang Ylang Olie</h3>
+          <p>Een exotische en bloemige olie met een diep ontspannende werking. Balanceert emoties, verlaagt de bloeddruk
+            en ondersteunt een gezonde huid.</p>
+        </div>
+      </div>
+  </div>
+</section>
+
+<footer>
+  <p>© OliePuur</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
